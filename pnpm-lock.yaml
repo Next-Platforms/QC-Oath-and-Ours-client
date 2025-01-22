@@ -57,8 +57,8 @@ importers:
         specifier: ^18.3.1
         version: 18.3.1(react@18.3.1)
       react-google-reviews:
-        specifier: ^1.6.2
-        version: 1.6.2(@types/react@18.3.11)(jquery@3.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^1.7.2
+        version: 1.7.2(@types/react@18.3.11)(jquery@3.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       tailwind-merge:
         specifier: ^2.5.4
         version: 2.5.4
@@ -2672,8 +2672,8 @@ packages:
     peerDependencies:
       react: ^18.3.1
 
-  react-google-reviews@1.6.2:
-    resolution: {integrity: sha512-DdWIAlWU4kFtWWDtqTWi8nExt8LzONfc9vqP3745v+CPG7WCQ0S4omupc39l6GVG1ZLmLCgn8oTuXcPMBL2h1w==}
+  react-google-reviews@1.7.2:
+    resolution: {integrity: sha512-ZK3MPSeAKeYGxPjIHWK2OIfpmdUEqmplHD13+TUFORt3L3gWhNdjxrAcz76x85G96YrBQ/D4nG/pd1mmz7RdCQ==}
     engines: {node: '>= 10.13'}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0-rc
@@ -6282,7 +6282,7 @@ snapshots:
       react: 18.3.1
       scheduler: 0.23.2
 
-  react-google-reviews@1.6.2(@types/react@18.3.11)(jquery@3.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-google-reviews@1.7.2(@types/react@18.3.11)(jquery@3.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@emotion/react': 11.14.0(@types/react@18.3.11)(react@18.3.1)
       '@types/react': 18.3.11
