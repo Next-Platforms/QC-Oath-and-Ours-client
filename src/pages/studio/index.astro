@@ -52,7 +52,7 @@ import { GoogleReviews } from '../../components/page-components/studio/google-re
 						{
 							image: './features/features-2.jpg',
 							title: 'ご家族やご親族との家族写真、集合写真も追加料金無しで撮影可能',
-							body: '当スタジオでは、ご家族やご親族とのお写真も無料で撮影させて頂くことが可能です。その際、お母様の黒留袖、お父様のモーニング衣装も無料でお貸出致します。ご家族やご親族と想い出に残る時間をお過ごしください。'
+							body: '当スタジオでは、ご家族・ご親族との撮影も無料で承っております。その場合、お母様の黒留袖、お父様のモーニングを3,000円でレンタルさせていただきます。ご家族・ご親族で思い出に残るひとときをお過ごしください。'
 						},
 						{
 							image: './features/3.jpeg',
@@ -179,7 +179,8 @@ import { GoogleReviews } from '../../components/page-components/studio/google-re
 								},
 								heading: '和も洋も、お二人の全ての美を残したいあなたへ',
 								title: '和洋装スタジオフォト',
-								body: 'ウェディングドレス、カラードレス、白無垢、色打掛から変更後 合計4着から選べるプラン」。全データお渡し可能、和装・洋装衣装のランクアップ、和洋小物ランクアップ料金もなしで撮影可能です。',
+
+								body: 'ウェディングドレス、カラードレス、白無垢、色打掛から変更後合計4着から選べるプラン。全データお渡し可能、和装・洋装衣装のランクアップ、和洋小物ランクアップ料金もなしで撮影可能です。',
 								subItems: ['データ240カット付', '全背景使用', '撮影時間3時間'],
 								price: '210,000',
 								ctaLink: '#'
@@ -258,41 +259,31 @@ import { GoogleReviews } from '../../components/page-components/studio/google-re
 								image: './options/apricot.jpg'
 							},
 							{
-								title: 'フルール（CTWアルバム）',
+								title: 'レター',
 								prices: [
 									{
 										points: 10,
-										price: '25,000'
+										price: '30,000'
 									},
 									{
 										points: 20,
+										price: '40,000'
+									},
+									{
+										points: 30,
+										price: '50,000'
+									}
+								],
+								image: './options/letter.jpg'
+							},
+							{
+								title: 'メロー',
+								prices: [
+									{
+										points: 10,
 										price: '35,000'
 									},
 									{
-										points: 30,
-										price: '45,000'
-									}
-								],
-								image: './options/fleur.jpg'
-							},
-							{
-								title: 'アルブル（ウッドカービング）',
-								prices: [
-									{
-										points: 20,
-										price: '55,000'
-									},
-									{
-										points: 30,
-										price: '65,000'
-									}
-								],
-								image: './options/arbre.jpg'
-							},
-							{
-								title: 'セルモン（フルフラット）',
-								prices: [
-									{
 										points: 20,
 										price: '45,000'
 									},
@@ -301,7 +292,21 @@ import { GoogleReviews } from '../../components/page-components/studio/google-re
 										price: '55,000'
 									}
 								],
-								image: './options/selmon.jpg'
+								image: './options/mellow.jpg'
+							},
+							{
+								title: 'レター',
+								prices: [
+									{
+										points: 20,
+										price: '50,000'
+									},
+									{
+										points: 30,
+										price: '60,000'
+									}
+								],
+								image: './options/kotohuku.jpg'
 							}
 						].map((item) => {
 							return <FeaturePriceCard {...item} />
