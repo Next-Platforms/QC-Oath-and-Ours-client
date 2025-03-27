@@ -1,7 +1,7 @@
 ---
 export interface Props {
 	title: string
-	price: string | number | 'ok'
+	price: string | number | 'ok' | string[]
 	inclPriceBrackets?: boolean
 }
 
@@ -12,10 +12,19 @@ const { title, price, inclPriceBrackets = true } = Astro.props
 	class="flex w-full flex-col gap-4 border-t border-divider px-[10px] py-4 last:border-b md:flex-row md:items-center md:justify-between md:px-[25px] md:py-6"
 >
 	<p class="md: text-base font-bold leading-[19px]">{title}</p>
-	<div class="ml-auto flex items-baseline">
+	<div
+		class={`ml-auto flex ${Array.isArray(price) ? 'flex-col gap-1 items-start' : 'items-baseline'}`}
+	>
 		{
 			price === 'ok' ? (
 				<span class="text-base leading-[19px]">持参OK</span>
+			) : Array.isArray(price) ? (
+				price.map((p) => (
+					<div class="flex items-baseline">
+						<b class="english mr-[6px] text-[26px] font-medium leading-[31px]">{p}</b>
+						{inclPriceBrackets ? <p class="text-base font-medium leading-[19px]">(税込)</p> : null}
+					</div>
+				))
 			) : (
 				<>
 					<span class="english mr-2 text-base font-medium leading-[19px]">¥</span>
