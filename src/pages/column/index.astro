@@ -32,7 +32,9 @@ const { posts, total } = await PostsApi.list({
 		mobileImage={MobileHeroImage.src}
 	/>
 	<div class="mx-auto pb-[100px] pt-[100px] page-container md:pb-[100px] md:pt-[100px]">
-		<div class="flex flex-col items-center gap-[70px] self-center px-5 md:flex-row">
+		<div
+			class="flex flex-col items-center gap-[70px] self-center px-5 md:grid md:grid-cols-2 lg:grid-cols-3"
+		>
 			{
 				posts.map((post) => {
 					return <ColumnCard post={post} />
